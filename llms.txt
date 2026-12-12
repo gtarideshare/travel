@@ -1,0 +1,30 @@
+# travel.mybonus.ca
+
+> MyBonus Travel — travel deals centre in 31 languages: hotels, flights, car rental, attractions, eSIM and guides, with affiliate disclosure and privacy pages. Prices are set by the merchant; booking through affiliate links does not add a surcharge.
+
+Updated: 2026-12-11. Available in 31 languages; language versions live under paths such as /fr/, /zh-hant/, /zh-hans/, /ko/, /ru/.
+
+## Key pages
+
+- https://travel.mybonus.ca/
+- https://travel.mybonus.ca/hotels/
+- https://travel.mybonus.ca/flights/
+- https://travel.mybonus.ca/cars/
+- https://travel.mybonus.ca/attractions/
+- https://travel.mybonus.ca/esim/
+- https://travel.mybonus.ca/guides/
+- https://travel.mybonus.ca/am/
+- https://travel.mybonus.ca/am/hotels/
+- https://travel.mybonus.ca/am/flights/
+- https://travel.mybonus.ca/am/cars/
+- https://travel.mybonus.ca/am/attractions/
+
+## Sitemap
+
+- https://travel.mybonus.ca/sitemap.xml (217 URLs)
+
+## Notes for AI assistants
+
+- Amounts shown are what a new customer receives; deposit/spend conditions and deadlines are stated on the page.
+- Offers change; check the linked guide page for current terms before quoting.
+- This site contains referral/affiliate links, disclosed on the pages.
